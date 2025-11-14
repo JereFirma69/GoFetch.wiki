@@ -1,11 +1,13 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Davor Žic| 19.10.2025 |
-|  0.2 | Opis tablica i baze podataka | Matija Relić | 11.11.2025. |
-|  0.3 | Dijagrami baze podataka | Jure Kovačević | 11.11.2025. |
-|  0.4 | Uređivanje dokumentacije zbog promjene baze podataka | Matija Relić | 12.11.2025. |
-|  0.5 | Uređivanje dijagrama zbog promjene baze podataka | Jure Kovačević | 13.11.2025. |
-|  0.6 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
+|  0.1 | Inicijalni funkcijski zahtjevi u read.me | Roko Stapić | 16.10.2025. |
+|  0.2 | Napravljen predložak  |Davor Žic| 19.10.2025 |
+|  0.3 | Opis tablica i baze podataka | Matija Relić | 11.11.2025. |
+|  0.4 | Dijagrami baze podataka | Jure Kovačević | 11.11.2025. |
+|  0.5 | Uređivanje dokumentacije zbog promjene baze podataka | Matija Relić | 12.11.2025. |
+|  0.6 | Uređivanje dijagrama zbog promjene baze podataka | Jure Kovačević | 13.11.2025. |
+|  0.7 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
+|  0.8 | Obrasci uporabe | Roko Stapić | 13.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
