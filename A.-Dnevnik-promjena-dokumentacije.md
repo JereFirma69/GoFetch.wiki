@@ -5,7 +5,7 @@
 |  0.3 | Dijagrami baze podataka | Jure Kovačević | 11.11.2025. |
 |  0.4 | Uređivanje dokumentacije zbog promjene baze podataka | Matija Relić | 12.11.2025. |
 |  0.5 | Uređivanje dijagrama zbog promjene baze podataka | Jure Kovačević | 13.11.2025. |
-|  0.6 | Dijagram razreda | Davor Žic | 13.11.2025. |
+|  0.6 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
