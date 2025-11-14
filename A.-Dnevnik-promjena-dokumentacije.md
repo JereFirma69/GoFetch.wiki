@@ -1,8 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|      | Opis tablica i baze podataka | Matija Relić | 11.11.2025. |
+|      | Uređivanje dokumentacije zbog promjene baze podataka | Matija Relić | 12.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
