@@ -11,3 +11,4 @@
 |  0.9 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
 |  0.10 | Azurirani funkcijski zahtjevi | Dorian Jerčić | 14.11.2025. |
 |  0.11 | Dodani dionici i akteri | Dorian Jerčić | 14.11.2025. |
+|  1.1 | Dodan dijagram stanja |
