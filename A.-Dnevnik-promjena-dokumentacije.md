@@ -12,3 +12,4 @@
 |  0.10 | Azurirani funkcijski zahtjevi | Dorian Jerčić | 14.11.2025. |
 |  0.11 | Dodani dionici i akteri | Dorian Jerčić | 14.11.2025. |
 |  1.1 | Dodan dijagram stanja | Matija Relić | 14.1.2026. |
+|  1.2 | Dodan dijagram aktivnosti | Jure Kovačević | 14.1.2026. |
