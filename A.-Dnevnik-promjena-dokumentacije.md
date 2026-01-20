@@ -11,5 +11,7 @@
 |  0.9 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
 |  0.10 | Azurirani funkcijski zahtjevi | Dorian Jerčić | 14.11.2025. |
 |  0.11 | Dodani dionici i akteri | Dorian Jerčić | 14.11.2025. |
-|  1.1 | Dodan dijagram stanja | Matija Relić | 14.1.2026. |
-|  1.2 | Dodan dijagram aktivnosti | Jure Kovačević | 14.1.2026. |
+|  1.1 | Dodan i opisan dijagram stanja | Matija Relić | 14.1.2026. |
+|  1.2 | Dodan i opisan dijagram aktivnosti | Jure Kovačević | 14.1.2026. |
+|  1.3 | Dijagrami komponenti i razmještaja | Jure Kovačević | 16.1.2026. |
+|  1.4 | Opisi dijagrama komponenti i razmještaja | Matija Relić | 20.1.2026. |
