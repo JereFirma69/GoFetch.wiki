@@ -9,7 +9,7 @@
 |  0.7 | Uređivanje dijagrama zbog promjene baze podataka | Jure Kovačević | 13.11.2025. |
 |  0.8 | Dodan opis projektnog zadatka | Dorian Jerčić | 13.11.2025. |
 |  0.9 | Dijagram razreda i sekvencijski dijagrami | Davor Žic | 13.11.2025. |
-|  0.10 | Azurirani funkcijski zahtjevi | Dorian Jerčić | 14.11.2025. |
+|  0.10 | Ažurirani funkcijski zahtjevi | Dorian Jerčić | 14.11.2025. |
 |  0.11 | Dodani dionici i akteri | Dorian Jerčić | 14.11.2025. |
 |  1.1 | Dodan i opisan dijagram stanja | Matija Relić | 14.1.2026. |
 |  1.2 | Dodan i opisan dijagram aktivnosti | Jure Kovačević | 14.1.2026. |
