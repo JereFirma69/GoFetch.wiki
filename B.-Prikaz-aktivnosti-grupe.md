@@ -54,14 +54,17 @@ n. sastanak
 * Datum: 16. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
+> * 
+> * 
 n. sastanak
 * Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
 > * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
 > * određivanje i podjela završnih zadataka pred predaju
+> > * termini rezervacija
+> > * povijesti rezervacija
+> > * 
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
