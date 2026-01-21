@@ -132,10 +132,14 @@ projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. D
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Opis problema
+
+Tijekom razvoja projekta suočili smo se s određenim poteškoćama, ponajprije kašnjenjem u realizaciji zadataka, nesavršenom komunikacijom među članovima tima te ograničenim prethodnim iskustvom u radu na sličnim projektima. Najizraženiji izazov u početnoj fazi bio je savladavanje razvojnih alata, te upoznavanje i uhodavanje u rad na projektu zbog čega je drugi razvojni ciklus protekao znatno lakše. Također, manji broj dodatnih obaveza nevezanih za projekt mogao je doprinijeti boljoj raspodjeli zadataka, kvalitetnijem donošenju odluka, bržem radu te jasnijem idejnom razvoju aplikacije.
+
+## Rješenja
+
+Identificirane izazove rješavali smo postupno, uz kontinuirano učenje korištenih alata i sustavnu izradu projektne dokumentacije. Tijekom rada stekli smo dragocjeno iskustvo timske suradnje, koje se pokazalo ključnim u završnim fazama razvoja aplikacije. Važan korak bio je i međusobno upoznavanje članova tima kako bismo potaknuli učinkovitiji rad i unaprijedili komunikaciju. Značajnu ulogu u koordinaciji i suradnji imale su aplikacije poput Discorda i WhatsAppa, koje su nam omogućile redovite sastanke, rasprave o programskom kodu te planiranje daljnjih faza razvoja aplikacije.
 
 
