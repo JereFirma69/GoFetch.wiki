@@ -5,49 +5,46 @@ _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 14. listopada 2025.
+* Prisustvovali: D.Žic, J.Kovačević, D.Jerčić, R.Stapić, A.Čerkez
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * uspostava WhatsApp grupe za komunikaciju svih članova
+> * upoznavanje članova tima
 
-n. sastanak
-* Datum: 24. listopada 2025.
-* Prisustvovali: J.Kovačević, M.Relić
-* Teme sastanka:
-> * smišljanje i definiranje osnovnog modela baze podataka
-
-n. sastanak
+2. sastanak
 * Datum: 17. listopada 2025.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
+> * uspostava Discord servera za komunikaciju svih članova i demonstratora
 > * podjela poslova svih članova:
-> > * backend: 
+> > * backend: R.S., D.Ž., D.J.
+> > * frontend: A.Č., E.T., po potrebi D.J. i D.Ž.
+> > * baza podataka: M.R., J.K.
+> * dogovor za napraviti početni dizajn home pagea
+> * određivanje funkcijskih i nefunckijskih zahtjeva
 
-n. sastanak
+3. sastanak
 * Datum: 24. listopada 2025.
 * Prisustvovali: J.Kovačević, M.Relić
 * Teme sastanka:
 > * smišljanje i definiranje osnovnog modela baze podataka
 
-n. sastanak
+4. sastanak
 * Datum: 10. studenog 2025.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
 > * definiranje osnovne strukture backenda
 > * definiranje paralele sa bazom podataka
 
-n. sastanak
+5. sastanak
 * Datum: 11. studenog 2025.
 * Prisustvovali: D.Žic, D.Jerčić, M.Relić,, A.Čerkez
 * Teme sastanka:
 > * rasprava oko definiranja profila za šetače i vlasnike
 
-n. sastanak
+6. sastanak
 * Datum: 13. studenog 2025.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez, demonstrator projekta
 * Teme sastanka:
@@ -56,16 +53,16 @@ n. sastanak
 > > * manji bug fixovi i errori
 > > * dovršavanje dijagrama obrazaca
 
-n. sastanak
+7. sastanak
 * Datum: 10. prosinca 2025.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
 > * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
 > * odluka za podjelu u manje timove po featurima:
 > > * 1 frontend i 1 backend za chat, recenzije i Google kalendat
-> > * M.R. i J.K. u potpunosti rade ostatak dokumentacij zbog minimalnih potrebnih promjena u bazi podataka 
+> > * M.R. i J.K. u potpunosti rade ostatak dokumentacije zbog minimalnih potrebnih promjena u bazi podataka 
 
-n. sastanak
+8. sastanak
 * Datum: 13. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
@@ -77,7 +74,7 @@ n. sastanak
 > > * resetiranje lozinke
 > > * session cookies
 
-n. sastanak
+9. sastanak
 * Datum: 16. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
@@ -86,7 +83,7 @@ n. sastanak
 > > * Google kalendar
 > > * chat service
 
-n. sastanak
+10. sastanak
 * Datum: 20. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
@@ -111,7 +108,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | aktivnost                                 | D.J. | D.Ž. | R.S. | A.Č. | E.T. | M.R. | J.K. |
 |:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| Sastanci                                  |      |      |      |      |      |      |      |
+| Sastanci                                  | 13   | 15   | 10   |  10  |  10  |      |  10  |
 | Upravljanje projektom                     |      |      |      |      |      |      |      |
 | Opis projektnog zadatka                   |      |      |      |      |      |      |      |
 | Funkcionalni zahtjevi                     |      |      |      |      |      |      |      |
