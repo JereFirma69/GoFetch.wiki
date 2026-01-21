@@ -109,13 +109,13 @@
 | Arhitektura i dizajn sustava              |      |   1  |      |  1   |  1   |      |  1   |
 | Baza podataka (dokumentacija)             |      |      |      |      |      |  3   |      |
 | Dijagram razreda                          |      |  0.5 |      |      |      |      |      |
-| Dijagram stanja                           |      |      |      |      |      |  1   |      |
+| Dijagram stanja                           |      |      |      |      |      |  2   |      |
 | Dijagram aktivnosti                       |      |      |      |      |      |  1   |   1  |
 | Dijagram komponenti                       |  1   |      |      |      |      |  1   |   1  |
 | Korištene tehnologije i alati             | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  1   | 0.25 |
 | Ispitivanje programskog rješenja          | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |   3  |
 | Dijagram razmještaja                      |  1   |      |      |      |      |  1   |   1  |
-| Upute za puštanje u pogon                 |      |      |      |      |      |      |   1  |
+| Upute za puštanje u pogon                 |      |      |      |      |      |      |   2  |
 | Dnevnik sastajanja                        |      |      |      |      |      |  3   |      |
 | Zaključak i budući rad                    |      |      |      |      |      |      |      |
 | Popis literature                          |      |      |      |      |      |      |      |
