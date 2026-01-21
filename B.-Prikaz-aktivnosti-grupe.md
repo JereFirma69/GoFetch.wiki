@@ -14,57 +14,87 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
 > * opis druge teme
 > * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+
 n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Datum: 24. listopada 2025.
+* Prisustvovali: J.Kovačević, M.Relić
+* Teme sastanka:
+> * smišljanje i definiranje osnovnog modela baze podataka
+
+n. sastanak
+* Datum: 17. listopada 2025.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * podjela poslova svih članova:
+> > * backend: 
+
+n. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: J.Kovačević, M.Relić
+* Teme sastanka:
+> * smišljanje i definiranje osnovnog modela baze podataka
+
+n. sastanak
+* Datum: 10. studenog 2025.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * definiranje osnovne strukture backenda
+> * definiranje paralele sa bazom podataka
+
+n. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: D.Žic, D.Jerčić, M.Relić,, A.Čerkez
+* Teme sastanka:
+> * rasprava oko definiranja profila za šetače i vlasnike
+
+n. sastanak
+* Datum: 13. studenog 2025.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez, demonstrator projekta
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije sa demonstratorom te traženje povratnih informacija za projekt
+> * određivanje i podjela zadataka pred prvu predaju
+> > * manji bug fixovi i errori
+> > * dovršavanje dijagrama obrazaca
+
+n. sastanak
+* Datum: 10. prosinca 2025.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
 > * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
+> * odluka za podjelu u manje timove po featurima:
+> > * 1 frontend i 1 backend za chat, recenzije i Google kalendat
+> > * M.R. i J.K. u potpunosti rade ostatak dokumentacij zbog minimalnih potrebnih promjena u bazi podataka 
+
 n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Datum: 13. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
-n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
-* Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
-n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
-* Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
-n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
-* Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
-n. sastanak
-* Datum: 20. siječnja 2026.
-* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
-* Teme sastanka:
-> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
+> * komentiranje dosadašnjeg napretka aplikacije
+> * podjela poslova za odraditi:
+> > * plaćanje karticom
+> > * status verifikacije profila
+> > * slika korisnika
+> > * resetiranje lozinke
+> > * session cookies
+
 n. sastanak
 * Datum: 16. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
-> * 
-> * 
+> * komentiranje dosadašnjeg napretka aplikacije
+> * podjela poslova za odraditi:
+> > * Google kalendar
+> > * chat service
+
 n. sastanak
 * Datum: 20. siječnja 2026.
 * Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
 * Teme sastanka:
 > * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
-> * određivanje i podjela završnih zadataka pred predaju
+> * određivanje i podjela završnih zadataka pred predaju:
 > > * termini rezervacija
 > > * povijesti rezervacija
-> > * 
+> > * review page
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
