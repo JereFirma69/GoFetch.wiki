@@ -16,3 +16,4 @@
 |  1.3 | Dijagrami komponenti i razmještaja | Jure Kovačević | 16.1.2026. |
 |  1.4 | Opisi dijagrama komponenti i razmještaja | Matija Relić | 20.1.2026. |
 |  1.5 | Upute za puštanje u pogon | Jure Kovačević | 20.1.2026. |
+|  1.6 | Uređen dijagram stanja | Matija Relić | 21.1.2026. |
