@@ -110,14 +110,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | Sastanci                                  |  9   |  10  |  9   |  9   |  9   |  9   |  9   |
 | Upravljanje projektom                     |  8   |   9  |  2   |  2   |  2   |  2   |  2   |
-| Opis projektnog zadatka                   |  2   |      |      |      |      |      |      |
-| Funkcionalni zahtjevi                     |  1.5 |      |      |      |      |      |      |
+| Opis projektnog zadatka                   |  3   |   1  |  1   |  0.5 | 0.5  | 0.5  | 0.5  |
+| Funkcionalni zahtjevi                     |  1.5 | 0.5  | 0.5  |  0.5 |  0.5 | 0.5  |  0.5 |
 | Opis pojedinih obrazaca                   |      |      |  2   |      |      |      |      |
 | Dijagram obrazaca                         |      |   1  |  3   |      |      |      |      |
 | Sekvencijski dijagrami                    |      |   1  |  3   |      |      |      |      |
 | Opis ostalih zahtjeva                     |      |      |  2   |      |      |      |      |
 | Analiza zahtjeva                          |  1   |   1  |  1   |      |      |      |      |
-| Arhitektura i dizajn sustava              |      | 1.5  |      |  1.5 |  1.5 |      |  1.5 |
+| Arhitektura i dizajn sustava              |      |   1  |      |  1   |  1   |      |  1   |
 | Baza podataka (dokumentacija)             |      |      |      |      |      |  5   |      |
 | Dijagram razreda                          |      |   2  |      |      |      |      |      |
 | Dijagram stanja                           |      |      |      |      |      |  3   |      |
