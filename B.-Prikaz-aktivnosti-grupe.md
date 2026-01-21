@@ -108,8 +108,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | aktivnost                                 | D.J. | D.Ž. | R.S. | A.Č. | E.T. | M.R. | J.K. |
 |:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| Sastanci                                  | 13   | 15   | 10   |  10  |  10  |      |  10  |
-| Upravljanje projektom                     |      |      |      |      |      |      |      |
+| Sastanci                                  |  9   |  10  |  9   |  9   |  9   |  9   |  9   |
+| Upravljanje projektom                     |  8   |   9  |  2   |  2   |  2   |  2   |  2   |
 | Opis projektnog zadatka                   |      |      |      |      |      |      |      |
 | Funkcionalni zahtjevi                     |      |      |      |      |      |      |      |
 | Opis pojedinih obrazaca                   |      |      |      |      |      |      |      |
