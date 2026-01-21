@@ -1,10 +1,4 @@
-TO DO 
-
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 
 1. sastanak
 * Datum: 14. listopada 2025.
@@ -100,11 +94,6 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > TODO: primjer
 
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 | aktivnost                                 | D.J. | D.Ž. | R.S. | A.Č. | E.T. | M.R. | J.K. |
 |:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
