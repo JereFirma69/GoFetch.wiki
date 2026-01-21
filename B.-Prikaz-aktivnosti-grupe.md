@@ -14,12 +14,54 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
 > * opis druge teme
 > * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 16. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, D.Jerčić, R.Stapić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
+n. sastanak
+* Datum: 20. siječnja 2026.
+* Prisustvovali: D.Žic, J.Kovačević, M.Relić, E.Topalović, A.Čerkez
+* Teme sastanka:
+> * komentiranje dosadašnjeg napretka aplikacije i dokumentacije
+> * određivanje i podjela završnih zadataka pred predaju
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -34,7 +76,8 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-| aktivnost                                 | D.J. | D.Ž. | R.Š. | A.Č. | E.T. | M.R. | J.K. |
+| aktivnost                                 | D.J. | D.Ž. | R.S. | A.Č. | E.T. | M.R. | J.K. |
+|:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | Sastanci                                  |      |      |      |      |      |      |      |
 | Upravljanje projektom                     |      |      |      |      |      |      |      |
 | Opis projektnog zadatka                   |      |      |      |      |      |      |      |
