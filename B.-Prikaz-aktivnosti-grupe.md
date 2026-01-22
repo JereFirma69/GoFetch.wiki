@@ -117,8 +117,8 @@
 | Dijagram razmještaja                      |  1   |      |      |      |      |  1   |   1  |
 | Upute za puštanje u pogon                 |      |      |      |      |      |      |   2  |
 | Dnevnik sastajanja                        |      |      |      |      |      |  3   |      |
-| Zaključak i budući rad                    |      |      |      |      |      |      |      |
-| Popis literature                          |      |      |      |      |      |      |      |
+| Zaključak i budući rad                    |      |      |      |      |      |  1   |      |
+| Popis literature                          |      |      |      |      |      |  0.5 |  0.5 |
 | Baza podataka                             |      |      |      |      |      |  10  |  10  |
 | Backend                                   |  25  |  25  |  25  |      |      |      |      |
 | Frontend                                  |      |      |      |  20  |  20  |      |      |
