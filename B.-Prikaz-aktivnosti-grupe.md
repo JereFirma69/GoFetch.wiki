@@ -98,31 +98,31 @@
 | aktivnost                                 | D.J. | D.Ž. | R.S. | A.Č. | E.T. | M.R. | J.K. |
 |:------------------------------------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | Sastanci                                  |  9   |  10  |  9   |  9   |  9   |  9   |  9   |
-| Upravljanje projektom                     |  8   |   9  |  2   |  2   |  2   |  2   |  2   |
-| Opis projektnog zadatka                   |  2   |   1  |  1   |      |      |      |      |
-| Funkcionalni zahtjevi                     |  1   |      |      |      |      |      |      |
+| Upravljanje projektom                     |  8   |   9  |      |      |      |      |      |
+| Opis projektnog zadatka                   |  2   |   1  |  1   |  1   |  1   | 0.5  | 0.5  |
+| Funkcionalni zahtjevi                     |  1   |      |      | 0.5  | 0.5  |      |      |
 | Opis pojedinih obrazaca                   |      |      |  1   |      |      |      |      |
 | Dijagram obrazaca                         |      |   1  |  2   |      |      |      |      |
 | Sekvencijski dijagrami                    |      |   1  |  2   |      |      |      |      |
-| Opis ostalih zahtjeva                     |      |      |  1   |      |      |      |      |
-| Analiza zahtjeva                          |  1   |   1  |  1   |      |      |      |      |
-| Arhitektura i dizajn sustava              |      |   2  |      |  1   |  1   |  1   |  1   |
-| Baza podataka (dokumentacija)             |      |      |      |      |      |  3   |      |
-| Dijagram razreda                          |      |  0.5 |      |      |      |      |      |
-| Dijagram stanja                           |      |      |      |      |      |  2   |      |
-| Dijagram aktivnosti                       |      |      |      |      |      |  1   |   1  |
-| Dijagram komponenti                       |  1   |      |      |      |      |  1   |   1  |
-| Korištene tehnologije i alati             | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  2   | 0.25 |
-| Ispitivanje programskog rješenja          | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |   3  |
-| Dijagram razmještaja                      |  1   |      |      |      |      |  1   |   1  |
-| Upute za puštanje u pogon                 |      |      |      |      |      |      |   2  |
-| Dnevnik sastajanja                        |      |      |      |      |      |  3   |      |
-| Zaključak i budući rad                    |      |      |      |      |      |  1   |      |
-| Popis literature                          |      |      |      |      |      |  0.5 |  0.5 |
-| Baza podataka                             |      |      |      |      |      |  10  |  10  |
-| Backend                                   |  25  |  25  |  25  |      |      |      |      |
-| Frontend                                  |      |      |      |  25  |  25  |      |      |
-| Učenje programskih alata                  |  10  |  10  |  10  |  10  |  10  |  6   |   6  |
+| Opis ostalih zahtjeva                     |      |      |  3   |      |      |      |      |
+| Analiza zahtjeva                          |  2   |   1  |  2   |   1  |   1  |      |      |
+| Arhitektura i dizajn sustava              |      |   2  |      |  1   |  1   |  3   |  4   |
+| Baza podataka (dokumentacija)             |      |      |      |      |      |  8   |   8  |
+| Dijagram razreda                          |      |  0.5 |      |      |      |  1   |   1  |
+| Dijagram stanja                           |      |      |      |      |      |  6   |      |
+| Dijagram aktivnosti                       |      |      |      |      |      |  4   | 6    |
+| Dijagram komponenti                       |  1   |      |      |      |      |  4   | 5    |
+| Korištene tehnologije i alati             | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  6   |   3  |
+| Ispitivanje programskog rješenja          | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  1   |   6  |
+| Dijagram razmještaja                      |  2   |      |      |      |      |  3   |   3  |
+| Upute za puštanje u pogon                 |      |      |      |      |      |      |   5  |
+| Dnevnik sastajanja                        |      |      |      |      |      |  4   |   1  |
+| Zaključak i budući rad                    |      |      |      |      |      |  3   |   1  |
+| Popis literature                          |      |      |      |      |      |  3   |  2   |
+| Baza podataka                             |      |      |      |      |      |  35  |  35  |
+| Backend                                   |  85  |  105 |  95  |      |      |      |      |
+| Frontend                                  |  10  |      |      |  90  |  85  |      |      |
+| Učenje programskih alata                  |  9   |  7   |  9   |  7   |  7   |  8   |   8  |
 
 
 # Dijagram pregleda promjena 
