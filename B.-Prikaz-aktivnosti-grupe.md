@@ -106,13 +106,13 @@
 | Sekvencijski dijagrami                    |      |   1  |  2   |      |      |      |      |
 | Opis ostalih zahtjeva                     |      |      |  1   |      |      |      |      |
 | Analiza zahtjeva                          |  1   |   1  |  1   |      |      |      |      |
-| Arhitektura i dizajn sustava              |      |   1  |      |  1   |  1   |      |  1   |
+| Arhitektura i dizajn sustava              |      |   2  |      |  1   |  1   |  1   |  1   |
 | Baza podataka (dokumentacija)             |      |      |      |      |      |  3   |      |
 | Dijagram razreda                          |      |  0.5 |      |      |      |      |      |
 | Dijagram stanja                           |      |      |      |      |      |  2   |      |
 | Dijagram aktivnosti                       |      |      |      |      |      |  1   |   1  |
 | Dijagram komponenti                       |  1   |      |      |      |      |  1   |   1  |
-| Korištene tehnologije i alati             | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  1   | 0.25 |
+| Korištene tehnologije i alati             | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |  2   | 0.25 |
 | Ispitivanje programskog rješenja          | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |   3  |
 | Dijagram razmještaja                      |  1   |      |      |      |      |  1   |   1  |
 | Upute za puštanje u pogon                 |      |      |      |      |      |      |   2  |
@@ -121,7 +121,7 @@
 | Popis literature                          |      |      |      |      |      |  0.5 |  0.5 |
 | Baza podataka                             |      |      |      |      |      |  10  |  10  |
 | Backend                                   |  25  |  25  |  25  |      |      |      |      |
-| Frontend                                  |      |      |      |  20  |  20  |      |      |
+| Frontend                                  |      |      |      |  25  |  25  |      |      |
 | Učenje programskih alata                  |  10  |  10  |  10  |  10  |  10  |  6   |   6  |
 
 
