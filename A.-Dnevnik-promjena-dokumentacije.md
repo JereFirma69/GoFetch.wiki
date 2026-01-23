@@ -22,3 +22,4 @@
 |  1.9 | Ispitivanje programskog rješenja | Jure Kovačević | 23.1.2026. |
 |  1.10 | Uređen dijagram aktivnosti | Jure Kovačević | 23.1.2026. |
 |  1.11 | Uređeni dijagrami komponenti i razmještaja | Jure Kovačević | 23.1.2026. |
+|  1.12 | Tehnologije za implementaciju aplikacije | Matija Relić | 23.1.2026. |
