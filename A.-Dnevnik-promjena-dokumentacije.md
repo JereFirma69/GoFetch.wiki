@@ -20,3 +20,5 @@
 |  1.7 | Uređen Prikaz aktivnosti grupe do kraja | Matija Relić | 21.1.2026. |
 |  1.8 | Zaključak i budući rad | Matija Relić | 22.1.2026. |
 |  1.9 | Ispitivanje programskog rješenja | Jure Kovačević | 23.1.2026. |
+|  1.10 | Uređen dijagram aktivnosti | Jure Kovačević | 23.1.2026. |
+|  1.11 | Uređeni dijagrami komponenti i razmještaja | Jure Kovačević | 23.1.2026. |
